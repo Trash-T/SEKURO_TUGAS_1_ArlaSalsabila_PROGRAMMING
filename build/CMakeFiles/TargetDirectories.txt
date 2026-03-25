@@ -1,0 +1,3 @@
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/build/CMakeFiles/robot.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/build/CMakeFiles/edit_cache.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/build/CMakeFiles/rebuild_cache.dir

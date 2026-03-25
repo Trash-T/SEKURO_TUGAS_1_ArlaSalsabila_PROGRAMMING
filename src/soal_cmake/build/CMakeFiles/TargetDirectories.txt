@@ -1,0 +1,7 @@
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/build/CMakeFiles/robot.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/build/CMakeFiles/edit_cache.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/build/CMakeFiles/rebuild_cache.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/build/CMakeFiles/list_install_components.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/build/CMakeFiles/install.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/build/CMakeFiles/install/local.dir
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/build/CMakeFiles/install/strip.dir

@@ -1,0 +1,1 @@
+/home/arla/Sekuro/SEKURO_TUGAS_1_ArlaSalsabila_PROGRAMMING/src/soal_cmake/bin/robot
