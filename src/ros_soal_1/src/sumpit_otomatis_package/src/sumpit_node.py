@@ -9,7 +9,7 @@ import math
 
 class SumpitNode(Node):
     def __init__(self, root):
-        super().__init__("gui_node")
+        super().__init__("sumpit_node")
         self.root = root
         self.root.geometry("500x500")
         self.root.title("Sumpit Otomatis")
